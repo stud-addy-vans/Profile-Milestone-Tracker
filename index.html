@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile-Milestone-Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="app-header">
+            <h1>Profile-Milestone-Tracker</h1>
+            <div class="theme-switcher">
+                <label for="themeToggle">Dark Mode</label>
+                <input type="checkbox" id="themeToggle" class="theme-toggle-checkbox">
+                <label for="themeToggle" class="theme-toggle-label"></label>
+            </div>
+        </header>
+
+        <section id="remindersSection" class="reminders-section"></section>
+        
+        <section class="profile-input-section">
+            <h2>Add a New Profile</h2>
+            <form id="addProfileForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="e.g., Mom" required>
+                </div>
+                <div class="form-group">
+                    <label for="birthdate">Birthdate:</label>
+                    <input type="date" id="birthdate" required>
+                </div>
+                <button type="submit" class="btn">Save Profile</button>
+            </form>
+        </section>
+
+        <section class="saved-profiles-section">
+            <div class="section-header">
+                <h2>Saved Profiles</h2>
+                <button id="compareBtn" class="btn" disabled>Compare (0/2)</button>
+            </div>
+            <div id="profileList" class="profile-list"></div>
+        </section>
+
+        <div id="result-container" class="result-container">
+            </div>
+
+        <div id="error-container" class="error-container"></div>
+    </div>
+
+    <dialog id="comparisonDialog" class="comparison-modal">
+        <div id="comparisonResult"></div>
+        <button id="closeDialogBtn" class="btn">Close</button>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
